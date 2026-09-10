@@ -183,25 +183,31 @@ a:hover {
     justify-content: center;
     gap: 20px;
     flex-wrap: nowrap;
-    margin-top: 1rem;
+    margin-top: 0.5rem;
 }
 
 .nav-bar a {
-    /* Terminal-like monospace font stack */
+    display: inline-block;
     font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
-    
-    /* Styling requirements */
-    color: black;
-    text-decoration: underline;
-    
+    font-variation-settings: normal;
+    color: #222;
+    text-decoration: none;
     font-weight: bold;
-    font-size: 0.95rem;
-    transition: opacity 0.2s;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    padding: 0.35rem 0.85rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fff;
+    transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
 
 .nav-bar a:hover {
-    /* Subtle feedback when hovering */
-    opacity: 0.6;
+    opacity: 1;
+    background-color: #f3edf5;
+    border-color: #ccc;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
 /* Experience List Styles */
