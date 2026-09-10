@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Andrew Cascio</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
@@ -18,41 +20,58 @@
 
         <section class="home-section">
             <div class="content-wrapper">
-                
-                <div class="image-info-group">
-                    <img src="images/profile.jpg" alt="Profile Image" class="hero-image">
-
-                    <div class="details-column">
-                        <div class="info-block noto-sans-contact">
-                            <p>M.S. Student</p>
-                            <p>Dept. of Computer Science</p>
-                            <p>Duke University</p>
-                        </div>
-
-                        <div class="info-block mono-font">
-                            <p>mailto:ac940@duke.edu</p>
-                        </div>
-
-                        <div class="info-block mono-font">
-                            <a href="files/acascio_cv.pdf">cv</a>
-                        </div>
-                    </div>
-                </div>
 
                 <div class="text-content noto-sans-text">
                     <p>
-                        I'm a Master's student at Duke University in the Department of Computer Science.
+                        I am a Ph.D. student at Duke University in the Department of Computer Science.
                         I'm interested in leveraging formal methods from programming languages to build provably
                         secure software systems that are practical to use. My current research is in differential privacy for SQL
-                        queries. I am advised by 
-                        <a href="https://users.cs.duke.edu/~dz132/">Danfeng Zhang</a>.
+                        queries, where I am advised by Danfeng Zhang.
+                    </p>
+                    <p>
+                        Before Duke, I completed a B.S. at Vanderbilt and spent two summers working at AWS and Alexa.
                     </p>
 
                     <nav class="nav-bar">
                         <a href="teaching.html">teaching</a>
                     </nav>
                 </div>
+                
+                <div class="image-info-group">
+                    <img src="images/profile.jpg" alt="Profile Image" class="hero-image">
+
+                    <div class="details-column">
+                        <div class="noto-sans-contact">
+                            <p>Dept. of Computer Science</p>
+                            <p>Duke University</p>
+                        </div>
+
+                        <div class="mono-font">
+                            <p>ac940@duke.edu</p>
+                        </div>
+
+                        <div class="mono-font links-container">                          
+                            <a href="https://scholar.google.com/citations?user=JvBAP4MAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
+                                <i class="fa-graduated-cap fa-brands fa-google-scholar"></i>
+                            </a>
+                            <a href="files/acascio_cv.pdf" target="_blank" aria-label="Download CV">
+                                <i class="fa-solid fa-file-lines"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
+
+            <section class="publications-section">
+                <h2 class="libre-baskerville-title publications-title">Papers</h2>
+
+                <article class="publication noto-sans-text">
+                    <p class="publication-title">DP4SQL: Differentially Private SQL with Flexible Privacy Policies</p>
+                    <p class="publication-authors">Andrew Cascio, KinChin Tong, Daniel Kifer, Zeyu Ding, Danfeng Zhang</p>
+                    <p class="publication-venue">Computer and Communications Security (CCS) 2026</p>
+                    <a href="https://arxiv.org/abs/2606.07883">[preprint]</a>
+                </article>
+            </section>
         </section>
 
     </main>
