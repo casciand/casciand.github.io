@@ -23,6 +23,25 @@ body {
     padding: 20px;
 }
 
+body.subpage {
+    align-items: flex-start;
+}
+
+body.subpage .main-container {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 40px);
+}
+
+body.subpage .page-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
 a {
     /* Styling requirements */
     color: black;
@@ -82,7 +101,7 @@ a:hover {
     align-items: center;
     justify-content: center;
     gap: 4rem;
-    margin-bottom: 3rem;
+    margin-bottom: 0;
     flex-shrink: 0;
     min-width: 734px;
 }
@@ -179,35 +198,53 @@ a:hover {
 
 /* Navigation Bar Styling */
 .nav-bar {
-    display: flex;
+    display: inline-flex;
     justify-content: center;
-    gap: 20px;
+    align-items: stretch;
+    gap: 0;
     flex-wrap: nowrap;
-    margin-top: 0.5rem;
+    margin-top: 2.5rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 0;
+    background-color: #fff;
+    filter:
+        drop-shadow(0 -0.5px 0 #e0e0e0)
+        drop-shadow(0 0.5px 0 #e0e0e0)
+        drop-shadow(-0.5px 0 0 #e0e0e0)
+        drop-shadow(0.5px 0 0 #e0e0e0);
+}
+
+.main-container > .nav-bar:first-child {
+    margin-top: 0;
+    margin-bottom: 2.5rem;
 }
 
 .nav-bar a {
-    display: inline-block;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
-    font-variation-settings: normal;
+    display: inline-flex;
+    align-items: center;
+    font-family: "Noto Sans", sans-serif;
+    font-variation-settings: "wdth" 100;
     color: #222;
     text-decoration: none;
-    font-weight: bold;
-    font-size: 0.82rem;
+    font-weight: 500;
+    font-size: 0.84rem;
     line-height: 1.4;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.03em;
     padding: 0.35rem 0.85rem;
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    background-color: #fff;
-    transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    border: none;
+    border-radius: 0;
+    background-color: transparent;
+    transition: background-color 0.2s, color 0.2s;
 }
 
-.nav-bar a:hover {
+.nav-bar a:hover,
+.nav-bar a[aria-current="page"] {
     opacity: 1;
     background-color: #f3edf5;
-    border-color: #ccc;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    box-shadow: none;
 }
 
 /* Experience List Styles */
@@ -215,7 +252,7 @@ a:hover {
     text-align: left;
     width: 600px;
     min-width: 600px;
-    margin: 0 auto 3rem auto;
+    margin: 0 auto;
     flex-shrink: 0;
 }
 
